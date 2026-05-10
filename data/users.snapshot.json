@@ -1,0 +1,26 @@
+[
+  {
+    "id": "b6678e2c-ab6c-4b59-a6ec-7a82fc3e9306",
+    "name": "Amira",
+    "email": "amira@example.com",
+    "password": "abc123"
+  },
+  {
+    "id": "015e0706-1241-4813-8478-ce6a26888db1",
+    "name": "Kacem",
+    "email": "kacemranim57@gamil.com",
+    "password": "123567"
+  },
+  {
+    "id": "da9e73b4-6d1e-45ee-9e75-e63d303f22c2",
+    "name": "yossra",
+    "email": "yossra@gmail.com",
+    "password": "1234"
+  },
+  {
+    "id": "17d87733-79a2-45d0-be72-e39f7d0a7aab",
+    "name": "Zahra chaarana",
+    "email": "zahra@example.com",
+    "password": "654321"
+  }
+]
